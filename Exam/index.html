@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>User Profile Card – Demo</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <article class="card" aria-label="User profile card">
+        <header class="card__header">
+            <figure class="avatar" aria-hidden="true">
+                <img src="imge/WhatsApp Image 2025-07-05 at 09.42.17_8f2a4861.jpg" alt="User avatar">
+            </figure>
+        </header>
+
+        <section class="card__body">
+            <div class="name-row">
+                <h2 class="name demo-long" title="Utsav Bavishi">
+                    Utsav Bavishi
+                </h2>
+                <button class="btn btn--ghost" title="Copy profile link">•••</button>
+            </div>
+            <div class="handle demo-long" title="@Utsav Bavishi 123">
+                @Utsav Bavishi 123
+            </div>
+
+            <div class="stats" role="list" aria-label="Profile statistics">
+                <div class="stat" role="listitem">
+                    <strong>1,248</strong>
+                    <span>Followers</span>
+                </div>
+                <div class="stat" role="listitem">
+                    <strong>327</strong>
+                    <span>Following</span>
+                </div>
+                <div class="stat" role="listitem">
+                    <strong>56</strong>
+                    <span>Projects</span>
+                </div>
+            </div>
+
+            <p class="bio" aria-label="User bio">
+                I’m a front-end engineer who loves building delightful, accessible interfaces.
+                I teach responsive design workshops and write about CSS tricks like layering
+                background images, managing overflow, and sane box-sizing. Outside of the editor,
+                you’ll find me birdwatching, sketching, and tasting every coffee in town.
+                <br><br>
+                This text is intentionally a bit long so you can see the scrollable area in action.
+                Try adding more content here to trigger the scrollbar and verify that the rounded
+                corners of the card still clip the content because of <code>overflow: hidden</code>
+                on the parent container.
+            </p>
+
+            <div class="tags" aria-label="Skills and interests">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">Boostrips</span>
+                <span class="tag">Media Query</span>
+            </div>
+
+            <div class="actions">
+                <button class="btn btn--primary">Follow</button>
+                <button class="btn btn--ghost">Message</button>
+            </div>
+        </section>
+    </article>
+</body>
+<script src="./Profile.js"></script>
+
+</html>
